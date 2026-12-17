@@ -78,6 +78,12 @@ const locations: StoreLocation[] = [
     address: '1130 Texas Palmyra Highway, Honesdale, PA 18431',
     coordinates: [-75.2193932, 41.5519030],
     website: 'https://jorobsnaturals.com/'
+  },
+  {
+    id: 'sunoco-iron-hill',
+    name: 'Sunoco Iron Hill',
+    address: '225 Roosevelt Hwy, Waymart, PA 18472',
+    coordinates: [-75.4404523, 41.5804223]
   }
 ]
 
