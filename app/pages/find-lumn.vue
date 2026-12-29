@@ -40,6 +40,12 @@ const locations: StoreLocation[] = [
     coordinates: [-75.3460, 41.4115]
   },
   {
+    id: 'qwik-mart-jessup',
+    name: 'Qwik Mart',
+    address: '1019 Constitution Ave, Jessup, PA 18434',
+    coordinates: [-75.5756181, 41.4749461]
+  },
+  {
     id: 'sunoco',
     name: 'Sunoco',
     address: '466 Hamlin Hwy, Hamlin, PA 18427',
